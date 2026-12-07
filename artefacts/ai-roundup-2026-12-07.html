@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Cotygodniowy przegląd badań AI, 7 grudnia 2026 | Michał Zadarnowski</title>
+        <meta
+            name="description"
+            content="Pięć prac o strukturze sieci neuronowych, treningu robotów, nadzorze agentów, usuwaniu wiedzy i asystentach głosowych."
+        />
+        <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="../assets/site.css" />
+        <link rel="stylesheet" href="../assets/field-notes.css" />
+    </head>
+    <body>
+        <main class="page article-page">
+            <article class="reading-article">
+                <header>
+                    <nav class="article-nav" aria-label="Nawigacja po serii">
+                        <a href="./#ai-roundup">Wszystkie wydania</a>
+                    </nav>
+                    <h1>Cotygodniowy przegląd badań AI</h1>
+                    <p class="publication-date"><time datetime="2026-12-07">7 grudnia 2026</time></p>
+                </header>
+                <div class="article-body field-note">
+                    <p>
+                        Pięć prac nowych w serii. Daty oznaczają publikację online w czasopiśmie
+                        albo zgłoszenie pierwszej wersji do arXiv.
+                    </p>
+
+                    <h2 lang="en">Emergent weight morphologies in deep neural networks</h2>
+                    <p>
+                        <time datetime="2026-12-06">6 grudnia 2026</time> ·
+                        Artykuł recenzowany w <cite lang="en">Nature Communications</cite>, wersja przed redakcją końcową ·
+                        <a href="https://www.nature.com/articles/s41467-026-79714-z">Tekst u wydawcy (DOI 10.1038/s41467-026-79714-z)</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Autorzy wyprowadzili teorię, według której wagi głębokiej
+                        sieci mogą podczas uczenia samorzutnie tworzyć powtarzalne wzory między kanałami.
+                        W eksperymentach numerycznych takie wzory pojawiały się przy różnych danych
+                        treningowych. Wcześniejszy <a href="https://arxiv.org/abs/2501.05550">preprint
+                        (arXiv:2501.05550)</a> ukazał się w 2025 roku.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Dla użytkownika to przede wszystkim
+                        wynik o procesie uczenia modeli, bez bezpośredniej zmiany w aplikacjach.
+                        Programiści trenujący sieci mogliby śledzić te wzory przy porównywaniu
+                        sposobów inicjalizacji wag. Agent monitorujący trening mógłby raportować,
+                        kiedy wzór się pojawia i jak wiąże się z wynikiem walidacji.
+                    </p>
+
+                    <h2 lang="en">AOPSI: Assisted On-Policy Self-Improvement for World Action Models</h2>
+                    <p>
+                        <time datetime="2026-12-04">4 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.07980">Rekord arXiv:2612.07980</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Gdy wirtualny robot popełniał błąd, symulator pomagał mu
+                        powtórzyć próbę. Zebrane przebiegi trafiały do treningu, dzięki czemu model ćwiczył
+                        na sytuacjach wynikających z własnych działań. W RoboCasa, przy takim samym
+                        budżecie treningowym i bez pomocy przy ocenie, odsetek ukończonych zadań wzrósł
+                        o 3,2 pkt proc., a skuteczność ukończenia całej sekwencji zadań ponad dwukrotnie.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownicy mogliby korzystać z robotów,
+                        które częściej kończą pracę po drobnej pomyłce. Programiści mogą sprawdzić, czy
+                        w ich symulatorach podobne próby dają lepsze dane treningowe. Agent sterujący
+                        robotem mógłby wyćwiczyć reakcje na stany, których brakuje w pokazach ekspertów.
+                        Wynik pochodzi z symulacji.
+                    </p>
+
+                    <h2 lang="en">AI Agents Can Self-Govern</h2>
+                    <p>
+                        <time datetime="2026-12-04">4 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.07908">Rekord arXiv:2612.07908</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Autorzy dali agentom wspólną bibliotekę formalnych
+                        dowodów matematycznych i narzędzia do egzekwowania reguł. W tym eksperymencie
+                        agenty wycofywały sfałszowane dowody i odbierały dostęp sprawcom bez interwencji
+                        człowieka. Reguły i narzędzia ustalili badacze.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Osoba zlecająca pracę grupie agentów mogłaby
+                        dostać informację, dlaczego wycofano wynik. Programiści mogą zacząć od zadań z
+                        automatyczną weryfikacją i odwracalnymi decyzjami. Agent mógłby oznaczać wynik,
+                        który nie przeszedł sprawdzianu, i przekazywać niejednoznaczne przypadki człowiekowi.
+                    </p>
+
+                    <h2 lang="en">The Erasure Index: Your Model Still Remembers What It Unlearned</h2>
+                    <p>
+                        <time datetime="2026-12-03">3 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.05870">Rekord arXiv:2612.05870</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Autorzy porównali, ile kroków treningu zajmuje modelowi
+                        ponowne nauczenie się usuwanych faktów, a ile nauczenie się faktów wymyślonych
+                        na potrzeby testu. W żadnej z 24 konfiguracji, w których modele konsekwentnie
+                        przestawały podawać wybrane fakty, badacze nie wykazali ich usunięcia. W 15
+                        konfiguracjach wiedza wracała na tyle szybko, że wynik wskazywał na jej tłumienie.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownik, który prosi o usunięcie danych,
+                        potrzebuje mocniejszego potwierdzenia niż zmiana odpowiedzi modelu. Programiści
+                        mogliby włączyć test ponownego uczenia do audytu. Agent audytujący mógłby
+                        raportować osobno, czy zniknęła odpowiedź i jak łatwo można ją przywrócić.
+                    </p>
+
+                    <h2 lang="en">TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks</h2>
+                    <p>
+                        <time datetime="2026-12-03">3 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.05869">Rekord arXiv:2612.05869</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Proste reguły wykrywania mowy osiągały w pierwszej
+                        wersji TurnBench wysoką wykrywalność końców wypowiedzi i przerwań. Test zaliczał
+                        decyzje podejmowane już po tym, jak druga osoba zaczęła mówić, i nie uwzględniał
+                        opóźnienia w rankingu. Twórcy <a href="https://turnbench.sesame.com/">TurnBench</a>
+                        przyjęli zaproponowaną metodę oceny w ustalonych momentach rozmowy.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownicy mogą odczuć różnicę w tym,
+                        jak często asystent wchodzi im w słowo. Programiści mogą mierzyć zarówno
+                        trafność decyzji, jak i czas reakcji. Agent głosowy mógłby uczyć się lepiej
+                        rozróżniać pauzę na namysł od końca wypowiedzi.
+                    </p>
+                </div>
+            </article>
+        </main>
+    </body>
+</html>
